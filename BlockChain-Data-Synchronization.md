@@ -1,4 +1,16 @@
-We divided the block synchronization into several segments. E.G., [Zone(from=1, to=81732), Zone(from=81733, to=163464), Zone(from=163465, to=245196), Zone(from=245197, to=326928)], and for each segment, we start a thread to synchronize paralleled.
+We divided the block synchronization into several segments.
+
+Provided the configuration:
+
+sync:
+  zone: 100000
+  cpu: 4
+
+We get:
+
+[Zone(from=1, to=81732), Zone(from=81733, to=163464), Zone(from=163465, to=245196), Zone(from=245197, to=326928)]
+
+and for each segment, we start a thread to synchronize paralleled.
 
 * Thread 45 starting populate
 * Thread 48 starting populate
